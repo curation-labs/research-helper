@@ -1,12 +1,13 @@
 {
   "name": "@curation-labs/research-helper",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Research helper: maps a topic, searches online (Context7 + web), synthesizes findings, and writes a structured Notion page. Auto-routes technical topics to Context7 and general topics to web search.",
   "skills": {
     "include": [
       "parallel-web-search",
       "parallel-web-extract",
-      "parallel-data-enrichment"
+      "parallel-data-enrichment",
+      "parallel-deep-research"
     ]
   },
   "servers": {
