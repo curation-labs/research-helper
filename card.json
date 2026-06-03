@@ -1,0 +1,32 @@
+{
+  "name": "@curation-labs/research-helper",
+  "version": "1.0.0",
+  "description": "Research helper: maps a topic, searches online (Context7 + web), synthesizes findings, and writes a structured Notion page. Auto-routes technical topics to Context7 and general topics to web search.",
+  "skills": {
+    "include": [
+      "parallel-web-search",
+      "parallel-web-extract",
+      "parallel-data-enrichment"
+    ]
+  },
+  "servers": {
+    "context7": {
+      "description": "Library and framework documentation lookup",
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp@^2.0.0"
+      ],
+      "optional": false
+    },
+    "notion": {
+      "description": "Notion workspace access via the official hosted MCP server",
+      "transport": "http",
+      "url": "https://mcp.notion.com/mcp",
+      "auth": "oauth",
+      "notes": "OAuth per user. After sync, run /mcp in Claude Code or `codex mcp login notion` to authenticate.",
+      "optional": true
+    }
+  }
+}

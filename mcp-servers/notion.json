@@ -1,0 +1,8 @@
+{
+  "description": "Notion workspace access via the official hosted MCP server",
+  "transport": "http",
+  "url": "https://mcp.notion.com/mcp",
+  "auth": "oauth",
+  "notes": "OAuth per user. After sync, run /mcp in Claude Code or `codex mcp login notion` to authenticate.",
+  "optional": true
+}

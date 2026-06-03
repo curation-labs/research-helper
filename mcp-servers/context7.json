@@ -1,0 +1,10 @@
+{
+  "description": "Library and framework documentation lookup",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@upstash/context7-mcp@^2.0.0"
+  ],
+  "optional": false
+}
